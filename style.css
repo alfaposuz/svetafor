@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.block {
+    width: 200px;
+    height: 400px;
+    background-color: black;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.block .qizil,
+.block .sariq, 
+.block .yashil
+{
+    width: 100px;
+    height: 100px;
+    background-color: grey;
+    border-radius: 50%;
+    margin: auto;
+}
